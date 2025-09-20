@@ -50,12 +50,9 @@ pip install opencv-python mediapipe numpy
 ## How to Run
 ```
 cd .\facial_detection\
-
 ```
 ```
-
 python .\finger_face_unlock.py
-
 ```
 
 
@@ -67,5 +64,4 @@ python .\finger_face_unlock.py
 ```
 ```
 Author: Mohammad Jambar
-
 ```
